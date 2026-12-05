@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="820" height="310" viewBox="0 0 820 310">
+  <title>Untitled-1</title>
+  <g id="Artboard_Fill" data-name="Artboard Fill">
+    <rect x="0" y="0" width="820" height="310" fill="#ffffff"/>
+  </g>
+  <g id="Layer_1" data-name="Layer 1">
+    <line x1="40" y1="210" x2="380" y2="210" fill="none" stroke="#dce9f5" stroke-width="24" stroke-miterlimit="10"/>
+    <line x1="40" y1="210" x2="380" y2="210" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-miterlimit="10"/>
+    <line x1="90" y1="150" x2="90" y2="210" fill="none" stroke="#999999" stroke-width="1.5" stroke-miterlimit="10" stroke-dasharray="4 3"/>
+    <line x1="220" y1="180" x2="220" y2="210" fill="none" stroke="#999999" stroke-width="1.5" stroke-miterlimit="10" stroke-dasharray="4 3"/>
+    <line x1="90" y1="150" x2="350" y2="210" fill="none" stroke="#555555" stroke-width="2" stroke-miterlimit="10"/>
+    <circle cx="90" cy="150" r="4" fill="#000000"/>
+    <circle cx="350" cy="210" r="4" fill="#000000"/>
+    <circle cx="220" cy="180" r="4" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10"/>
+    <line x1="440" y1="210" x2="780" y2="210" fill="none" stroke="#dce9f5" stroke-width="24" stroke-miterlimit="10"/>
+    <line x1="440" y1="210" x2="780" y2="210" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-miterlimit="10"/>
+    <line x1="490" y1="150" x2="490" y2="210" fill="none" stroke="#999999" stroke-width="1.5" stroke-miterlimit="10" stroke-dasharray="4 3"/>
+    <line x1="490" y1="150" x2="750" y2="210" fill="none" stroke="#555555" stroke-width="2" stroke-miterlimit="10"/>
+    <circle cx="490" cy="150" r="4" fill="#000000"/>
+    <circle cx="750" cy="210" r="4" fill="#000000"/>
+    <circle cx="490" cy="210" r="4" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10"/>
+    <circle cx="620" cy="210" r="4" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 30 40)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#000000"><tspan x="0" y="0">a  Before: sag measured from the edge&apos;s points</tspan></text>
+    <text transform="matrix(1 0 0 1 30 66)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">Every node on the edge stands g off S, new ones too:</tspan></text>
+    <text transform="matrix(1 0 0 1 30 82)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">the middle of side AB stays g/2 off S, past the band,</tspan></text>
+    <text transform="matrix(1 0 0 1 30 98)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">so each round splits the edge again.</tspan></text>
+    <text transform="matrix(1 0 0 1 430 40)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#000000"><tspan x="0" y="0">b  After: sag measured from the corners&apos; points on S</tspan></text>
+    <text transform="matrix(1 0 0 1 430 66)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">A&apos; is A&apos;s point on S at its parameters; the middle of A&apos;B</tspan></text>
+    <text transform="matrix(1 0 0 1 430 82)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">lies inside the band, so nothing is split. The mesh still</tspan></text>
+    <text transform="matrix(1 0 0 1 430 98)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">uses A: g is the file&apos;s, within the edge&apos;s tolerance.</tspan></text>
+    <text transform="matrix(1 0 0 1 100 142)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">A, a node on the edge</tspan></text>
+    <text transform="matrix(1 0 0 1 72 186)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">g</tspan></text>
+    <text transform="matrix(1 0 0 1 228 172)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">middle of AB, g/2 off S</tspan></text>
+    <text transform="matrix(1 0 0 1 40 250)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">S, the face</tspan></text>
+    <text transform="matrix(1 0 0 1 150 250)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">chord band, ±tol</tspan></text>
+    <text transform="matrix(1 0 0 1 280 250)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">B, an inner node</tspan></text>
+    <line x1="55" y1="238" x2="55" y2="212" fill="none" stroke="#000000" stroke-width="0.75" stroke-miterlimit="10"/>
+    <line x1="175" y1="238" x2="175" y2="223" fill="none" stroke="#000000" stroke-width="0.75" stroke-miterlimit="10"/>
+    <line x1="330" y1="238" x2="347" y2="214" fill="none" stroke="#000000" stroke-width="0.75" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 500 142)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">A, the edge&apos;s node</tspan></text>
+    <text transform="matrix(1 0 0 1 472 186)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">g</tspan></text>
+    <text transform="matrix(1 0 0 1 440 250)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">A&apos;, on S</tspan></text>
+    <text transform="matrix(1 0 0 1 540 290)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">middle of A&apos;B, on S, inside the band</tspan></text>
+    <text transform="matrix(1 0 0 1 680 250)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">B, an inner node</tspan></text>
+    <text transform="matrix(1 0 0 1 786 215)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">S</tspan></text>
+    <line x1="470" y1="238" x2="487" y2="214" fill="none" stroke="#000000" stroke-width="0.75" stroke-miterlimit="10"/>
+    <line x1="620" y1="276" x2="620" y2="214" fill="none" stroke="#000000" stroke-width="0.75" stroke-miterlimit="10"/>
+    <line x1="730" y1="238" x2="747" y2="214" fill="none" stroke="#000000" stroke-width="0.75" stroke-miterlimit="10"/>
+  </g>
+</svg>
